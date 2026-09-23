@@ -19,8 +19,8 @@
     "typecheck": "tsc --noEmit",
     "benchmark": "tsx scripts/benchmark.ts",
     "test:postgres": "tsx scripts/postgres-integration.ts",
-    "format": "prettier --write apps packages tests scripts docs/adr docs/*.md *.json *.ts *.yaml README.md",
-    "format:check": "prettier --check apps packages tests scripts docs/adr docs/*.md *.json *.ts *.yaml README.md"
+    "format": "prettier --write apps packages tests scripts docs/adr docs/product docs/*.md *.json *.ts *.yaml README.md",
+    "format:check": "prettier --check apps packages tests scripts docs/adr docs/product docs/*.md *.json *.ts *.yaml README.md"
   },
   "devDependencies": {
     "@playwright/test": "1.55.1",

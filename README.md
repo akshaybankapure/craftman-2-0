@@ -58,3 +58,7 @@ Implemented: one-storey, one-dwelling, rectangular-site architectural workflow u
 Not implemented: multi-storey apartments, irregular-site packing, arbitrary raster/PDF reconstruction, IFC exchange, structural design, MEP engineering, statutory compliance, external language/vision inference, collaborative CRDT editing, verified accessibility or full environmental simulation. The architecture preserves those extension points without presenting fake results.
 
 See [Architecture](docs/ARCHITECTURE.md), [building model](docs/BUILDING_MODEL.md), [algorithm decisions](docs/ALGORITHM_DECISIONS.md), and [validation](docs/ENGINEERING_VALIDATION.md). The original GPL license is preserved.
+
+## Product direction and backlog
+
+See the [product workspace](docs/product/README.md) for the research-backed product note, 20-module capability map, 120 proposed user stories, phased release gates and next implementation backlog. Proposed capabilities are distinguished from the working scope above.
