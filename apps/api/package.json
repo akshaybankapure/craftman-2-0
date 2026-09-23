@@ -1,0 +1,11 @@
+{
+  "name": "@craftman/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@craftman/core": "0.1.0",
+    "pg": "8.16.3",
+    "zod": "4.1.11"
+  }
+}

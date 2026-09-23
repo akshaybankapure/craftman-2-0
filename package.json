@@ -1,0 +1,39 @@
+{
+  "name": "craftman",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "npm run dev --workspace @craftman/web",
+    "build": "tsc --noEmit && npm run build --workspace @craftman/web",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "api": "node --env-file=.env --import tsx apps/api/src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "benchmark": "tsx scripts/benchmark.ts",
+    "test:postgres": "tsx scripts/postgres-integration.ts",
+    "format": "prettier --write apps packages tests scripts docs/adr docs/*.md *.json *.ts *.yaml README.md",
+    "format:check": "prettier --check apps packages tests scripts docs/adr docs/*.md *.json *.ts *.yaml README.md"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.55.1",
+    "@types/node": "22.18.6",
+    "@types/pg": "8.15.5",
+    "@types/react": "19.1.16",
+    "@types/react-dom": "19.1.9",
+    "@types/three": "0.180.0",
+    "fast-check": "4.3.0",
+    "prettier": "3.6.2",
+    "tsx": "4.20.6",
+    "typescript": "5.9.2",
+    "vite": "7.3.6",
+    "vitest": "4.1.11"
+  }
+}

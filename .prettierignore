@@ -1,0 +1,6 @@
+# Preserve the original supplied specification.
+docs/MASTER_SPEC.md
+artifacts/
+test-results/
+apps/web/dist/
+package-lock.json
